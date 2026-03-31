@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Talan-Dre
 
-<!--
-**Talan-Dre/Talan-Dre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full-Stack Developer  
+Java | Spring Boot | React | SQL  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### Full Stack Auth System
+- Spring Boot + JWT Authentication
+- React Frontend
+- Secure API design  
+
+🔗 Backend: https://github.com/Talan-Dre/java-springboot-user-api  
+🔗 Frontend: https://github.com/Talan-Dre/react-auth-frontend  
+
+---
+
+### PHP News Website
+- User authentication system  
+- MySQL database integration  
+
+🔗 https://github.com/Talan-Dre/php-news-website  
+
+---
+
+###  Java User System
+- Object-Oriented design  
+- Login & registration system  
+
+🔗 https://github.com/Talan-Dre/java-user-management-system  
+
+---
+
+## Skills
+
+- Java (Spring Boot)
+- React
+- SQL / MySQL
+- PHP
+- REST APIs
+- Authentication Systems
+
+---
+
+## 🌍 Portfolio
+
+👉 https://talandredejager.vercel.app/
+
+---
+
+## 📬 Contact
+
+📧 talandre07dejager@gmail.com  
+🔗 LinkedIn: https://linkedin.com/in/talan-dre-de-jager
